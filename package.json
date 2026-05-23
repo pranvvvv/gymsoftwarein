@@ -1,0 +1,11 @@
+{
+  "name": "gymsoftwaredemo-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix fitboat-modern run dev",
+    "build": "npm --prefix fitboat-modern run build",
+    "start": "npm --prefix fitboat-modern run start",
+    "lint": "npm --prefix fitboat-modern run lint",
+    "type-check": "npm --prefix fitboat-modern run type-check"
+  }
+}
